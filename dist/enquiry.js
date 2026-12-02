@@ -1,0 +1,7 @@
+const {toast,track}=window.NR;
+document.querySelectorAll('.enquiry-form').forEach(form=>{
+ const query=new URLSearchParams(location.search).get('course');if(form.elements.course&&['basic','advanced','pro','unsure'].includes(query))form.elements.course.value=query;
+ form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const data=new FormData(form),course=form.dataset.course||data.get('course')||'Help me choose';const names={basic:'Basic Nail Tech',advanced:'Advanced Nail Tech',pro:'Pro Nail Tech',unsure:'Help me choose'};const message=`Hello Nail Revolution Academy,\nName: ${data.get('name')}\nCourse: ${names[course]||course}\nExperience and goals: ${data.get('goals')}\nPlease share course fees, duration, kit inclusions and upcoming batches.`;
+ const panel=form.querySelector('.enquiry-review');panel.replaceChildren();const text=document.createElement('p');text.textContent=message;const note=document.createElement('p');note.textContent='Your enquiry has not been sent. Review it, then send it to the academy in WhatsApp.';const link=document.createElement('a');link.className='button';link.textContent='Send via WhatsApp';link.href='https://wa.me/919986153243?text='+encodeURIComponent(message);link.target='_blank';link.rel='noopener';link.addEventListener('click',()=>track('whatsapp_click',{course_id:course}));panel.append(text,note,link);panel.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});
+ });
+});

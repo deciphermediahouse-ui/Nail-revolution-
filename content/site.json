@@ -1,0 +1,566 @@
+{
+  "business": {
+    "name": "Nail Revolution",
+    "founder": "Leesha Chouhan",
+    "phone": "+919986153243",
+    "whatsapp": "919986153243",
+    "instagram": "https://www.instagram.com/nail_revolution_bengaluru/",
+    "address": "2nd floor, BSR Memoirs, 15, New BEL Road, Bengaluru, Karnataka 560054",
+    "hours": null,
+    "productionOrigin": "https://www.nailrevolution.in",
+    "indexProduction": false
+  },
+  "services": [
+    {
+      "slug": "gel-polish",
+      "name": "Gel polish & finishes",
+      "description": "A clean colour, a pearlescent glow or a considered French finish. Beautiful details for your everyday.",
+      "image": "nail-2.webp",
+      "alt": "Pearlescent almond manicure at Nail Revolution",
+      "styles": [
+        "Gel",
+        "Shimmer",
+        "French",
+        "Ombré"
+      ],
+      "benefits": [
+        "Natural-nail finish",
+        "Colour consultation",
+        "Personalised design"
+      ],
+      "price": null,
+      "duration": null
+    },
+    {
+      "slug": "nail-extensions",
+      "name": "Extensions & refills",
+      "description": "Shape, length and balance, designed around you. Explore gel extensions, form extensions and maintenance.",
+      "image": "nail-7.webp",
+      "alt": "Long almond nails with soft shimmer",
+      "styles": [
+        "Gel extensions",
+        "Form extensions",
+        "Gel refill",
+        "Acrylic refill"
+      ],
+      "benefits": [
+        "Custom length and shape",
+        "Enhancement consultation",
+        "Maintenance advice"
+      ],
+      "price": null,
+      "duration": null
+    },
+    {
+      "slug": "custom-nail-art",
+      "name": "Custom nail art",
+      "description": "From delicate accents to expressive colour and intricate detail. Bring a reference or find your own direction.",
+      "image": "art-5.webp",
+      "alt": "Pink and white wave nail art",
+      "styles": [
+        "Freehand",
+        "Stones",
+        "3D accents",
+        "Bridal consultation"
+      ],
+      "benefits": [
+        "Personal design consultation",
+        "Occasion-led styling",
+        "Individual accents"
+      ],
+      "price": null,
+      "duration": null
+    },
+    {
+      "slug": "nail-care",
+      "name": "Care & removal",
+      "description": "A thoughtful reset for your nails. Discuss strengthening, overlays and removal with your technician.",
+      "image": "nail-1.webp",
+      "alt": "Client manicure in the nail studio",
+      "styles": [
+        "Strengthening",
+        "Natural-nail overlay",
+        "Polish removal",
+        "Extension removal"
+      ],
+      "benefits": [
+        "Nail condition consultation",
+        "Removal advice",
+        "Next-set planning"
+      ],
+      "price": null,
+      "duration": null
+    }
+  ],
+  "designs": [
+    {
+      "id": "pearl",
+      "name": "The pearl edit",
+      "image": "nail-2.webp",
+      "large": "nail-2.jpg",
+      "category": [
+        "Chrome",
+        "Minimalist",
+        "Gel Extensions"
+      ],
+      "description": "A pearlescent almond finish with a soft, light-catching sheen."
+    },
+    {
+      "id": "soft",
+      "name": "A softer statement",
+      "image": "nail-7.webp",
+      "large": "nail-7.jpg",
+      "category": [
+        "Minimalist",
+        "Gel Extensions"
+      ],
+      "description": "An understated shimmer and a softly tapered shape."
+    },
+    {
+      "id": "wave",
+      "name": "Colour in motion",
+      "image": "art-5.webp",
+      "large": "art-5.jpg",
+      "category": [
+        "Custom Nail Art",
+        "Seasonal"
+      ],
+      "description": "Pink and white waves, finished with playful glitter accents."
+    }
+  ],
+  "courses": [
+    {
+      "slug": "basic",
+      "title": "Basic Nail Tech",
+      "level": "Foundation",
+      "description": "Build your foundation in nail preparation, gel application and expressive nail art.",
+      "modules": [
+        {
+          "title": "Introduction to Nail Technology",
+          "topics": [
+            "Overview of the course",
+            "Importance of nail care and hygiene"
+          ]
+        },
+        {
+          "title": "Nail Shapes",
+          "topics": [
+            "Different nail shapes (e.g., square, oval, almond, coffin, stiletto)",
+            "Choosing the right shape for clients"
+          ]
+        },
+        {
+          "title": "Nail Anatomy",
+          "topics": [
+            "Structure of the nail (e.g., nail plate, cuticle, nail bed)",
+            "Understanding nail growth"
+          ]
+        },
+        {
+          "title": "Types of Nails",
+          "topics": [
+            "Natural nails vs. artificial nails",
+            "Different types of artificial nails (e.g., acrylic, gel, dip powder)"
+          ]
+        },
+        {
+          "title": "Nail Prep",
+          "topics": [
+            "Preparing the natural nail for application",
+            "Importance of proper nail preparation"
+          ]
+        },
+        {
+          "title": "Gel Polish Application",
+          "topics": [
+            "Steps for applying gel polish",
+            "Tips for a long-lasting gel polish application"
+          ]
+        },
+        {
+          "title": "Gel Extensions Detailed Procedure",
+          "topics": [
+            "Step-by-step process for gel extensions",
+            "Nail extension techniques"
+          ]
+        },
+        {
+          "title": "Gel Polish Removal",
+          "topics": [
+            "Safe gel polish removal techniques",
+            "Avoiding damage to the natural nail"
+          ]
+        },
+        {
+          "title": "Extension Removal",
+          "topics": [
+            "Removing nail extensions without causing harm",
+            "Proper tools and techniques for extension removal"
+          ]
+        },
+        {
+          "title": "Nail Art Techniques",
+          "topics": [
+            "Ombré Art: Gradient nail designs using a sponge or brush",
+            "French Tips: Classic white tip manicure techniques",
+            "Dotting Tool Art: Creating designs with dotting tools",
+            "Marble Art: Creating marble effects using nail polish",
+            "Freehand Art: Creating intricate designs without stencils or guides"
+          ]
+        },
+        {
+          "title": "Practice and Application",
+          "topics": [
+            "Hands-on practice of all techniques",
+            "Creating nail art designs on tips or practice hands"
+          ]
+        },
+        {
+          "title": "Client Consultation and Communication",
+          "topics": [
+            "Interacting with clients to understand their preferences",
+            "Providing recommendations based on client needs"
+          ]
+        },
+        {
+          "title": "Health and Safety",
+          "topics": [
+            "Importance of sanitation and hygiene in nail technology",
+            "Preventing the spread of infections"
+          ]
+        },
+        {
+          "title": "Business Basics",
+          "topics": [
+            "Setting up a nail tech business",
+            "Marketing and promoting nail services"
+          ]
+        },
+        {
+          "title": "Final Assessment and Certification",
+          "topics": [
+            "Practical and theoretical assessment",
+            "Certification upon successful completion"
+          ]
+        }
+      ],
+      "fee": null,
+      "duration": null,
+      "batches": []
+    },
+    {
+      "slug": "advanced",
+      "title": "Advanced Nail Tech",
+      "level": "Technique",
+      "description": "Develop your skills in enhancements, refills, advanced art and salon practice.",
+      "modules": [
+        {
+          "title": "Review of Basic Concepts",
+          "topics": [
+            "Quick review of nail shapes, anatomy, types, prep, and basic techniques"
+          ]
+        },
+        {
+          "title": "Acrylic Extensions",
+          "topics": [
+            "Detailed procedure for acrylic nail extensions",
+            "Understanding acrylic products and tools"
+          ]
+        },
+        {
+          "title": "Gel Nail Extensions",
+          "topics": [
+            "Preparation of natural nails for gel extensions",
+            "Applying gel extensions with forms or tips",
+            "Curing techniques and times for gel extensions"
+          ]
+        },
+        {
+          "title": "Refilling of Extensions",
+          "topics": [
+            "Techniques for refilling acrylic, gel, and hybrid extensions",
+            "Maintaining the health of natural nails during refills"
+          ]
+        },
+        {
+          "title": "Feet Nail Extensions",
+          "topics": [
+            "Special considerations and techniques for extending toenails",
+            "Pedicure techniques for extended toenails"
+          ]
+        },
+        {
+          "title": "Gel Polish Removal",
+          "topics": [
+            "Advanced gel polish removal techniques for different types of nails",
+            "Minimizing damage to natural nails"
+          ]
+        },
+        {
+          "title": "Extension Removal",
+          "topics": [
+            "Advanced methods for removing various types of nail extensions",
+            "Dealing with challenging removal scenarios"
+          ]
+        },
+        {
+          "title": "Advanced Nail Art Techniques",
+          "topics": [
+            "Ombré Art: Advanced gradient techniques and color blending",
+            "French Tips: Creative variations and designs",
+            "Dotting Tool Art: Complex designs and patterns",
+            "Marble Art: Advanced marble effects using different techniques",
+            "Freehand Nail Art: Intricate designs and detailing",
+            "Liner Nail Art: Creating designs using fine nail art brushes",
+            "Floral Nail Art: 3D and detailed floral designs",
+            "Chrome Nails: Application and techniques for metallic chrome finishes",
+            "Cat Eye Nails: Creating the cat-eye effect with magnetic polish",
+            "Blooming Nail Art: Creating blooming or spreading designs",
+            "Rhinestone Art: Applying rhinestones in intricate patterns",
+            "Foil Art: Using foil for unique nail designs"
+          ]
+        },
+        {
+          "title": "Nail Art Composition and Design",
+          "topics": [
+            "Principles of nail art composition and design",
+            "Creating cohesive and visually appealing nail art designs"
+          ]
+        },
+        {
+          "title": "Advanced Techniques for Nail Enhancement",
+          "topics": [
+            "Advanced techniques for shaping and sculpting nails",
+            "Creating custom nail shapes and designs"
+          ]
+        },
+        {
+          "title": "Client Consultation and Trend Analysis",
+          "topics": [
+            "Advanced consultation techniques for understanding client preferences",
+            "Staying updated with the latest nail trends and designs"
+          ]
+        },
+        {
+          "title": "Salon Management and Marketing",
+          "topics": [
+            "Advanced strategies for managing a nail salon or business",
+            "Marketing and promoting advanced nail services"
+          ]
+        },
+        {
+          "title": "Health and Safety",
+          "topics": [
+            "Advanced practices for maintaining salon hygiene and sanitation",
+            "Preventing and managing nail-related infections"
+          ]
+        },
+        {
+          "title": "Advanced Nail Care and Troubleshooting",
+          "topics": [
+            "Nail care tips for maintaining healthy natural nails",
+            "Troubleshooting common issues with nail enhancements"
+          ]
+        },
+        {
+          "title": "Final Assessment and Certification",
+          "topics": [
+            "Practical and theoretical assessment of advanced techniques"
+          ]
+        }
+      ],
+      "fee": null,
+      "duration": null,
+      "batches": []
+    },
+    {
+      "slug": "pro",
+      "title": "Pro Nail Tech",
+      "level": "Artistry",
+      "description": "Explore sculpting, intricate design, advanced shaping and professional practice.",
+      "modules": [
+        {
+          "title": "Advanced Nail Shapes",
+          "topics": [
+            "Detailed study of advanced nail shapes (e.g., edge, lipstick, flare)",
+            "Techniques for creating and customizing nail shapes"
+          ]
+        },
+        {
+          "title": "Advanced Nail Anatomy",
+          "topics": [
+            "In-depth understanding of nail structure and function",
+            "Nail health and common nail disorders"
+          ]
+        },
+        {
+          "title": "Advanced Types of Nails",
+          "topics": [
+            "Advanced study of natural nails vs. artificial nails",
+            "Specialty nails (e.g., fiberglass, silk wraps)"
+          ]
+        },
+        {
+          "title": "Advanced Nail Prep",
+          "topics": [
+            "Advanced techniques for preparing natural nails",
+            "Nail prep for complex nail designs"
+          ]
+        },
+        {
+          "title": "Gel Polish Application Techniques",
+          "topics": [
+            "Advanced gel polish application techniques (e.g., color blending, layering)",
+            "Creating intricate designs with gel polish"
+          ]
+        },
+        {
+          "title": "Advanced Gel Extensions",
+          "topics": [
+            "Advanced procedures for gel extensions (e.g., dual forms, sculpting)",
+            "Customizing gel extensions for different nail shapes"
+          ]
+        },
+        {
+          "title": "Advanced Acrylic Extensions",
+          "topics": [
+            "Advanced techniques for acrylic extensions (e.g., 3D designs, encapsulation)",
+            "Creating custom acrylic designs"
+          ]
+        },
+        {
+          "title": "Refilling Techniques",
+          "topics": [
+            "Advanced refilling techniques for acrylic, gel, and poly gel extensions",
+            "Maintaining the integrity and strength of nail enhancements"
+          ]
+        },
+        {
+          "title": "Advanced Feet Nail Extensions",
+          "topics": [
+            "Techniques for extending toenails with various materials",
+            "Pedicure techniques for extended toenails"
+          ]
+        },
+        {
+          "title": "Form Extensions",
+          "topics": [
+            "Detailed procedure for creating nail extensions using forms",
+            "Advanced shaping and sculpting techniques"
+          ]
+        },
+        {
+          "title": "Poly Gel Extensions",
+          "topics": [
+            "Step-by-step procedure for poly gel extensions",
+            "Advantages and applications of poly gel"
+          ]
+        },
+        {
+          "title": "Gel Polish Removal",
+          "topics": [
+            "Advanced gel polish removal techniques",
+            "Minimizing damage and maintaining nail health"
+          ]
+        },
+        {
+          "title": "Extension Removal",
+          "topics": [
+            "Advanced methods for removing various types of extensions",
+            "Dealing with challenging removal scenarios"
+          ]
+        },
+        {
+          "title": "Advanced Nail Art Techniques",
+          "topics": [
+            "Ombré Art: Advanced gradient techniques and color combinations",
+            "French Tips: Creative variations and designs",
+            "Dotting Tool Art: Complex designs and patterns",
+            "Marble Art: Advanced marble effects using different techniques",
+            "Freehand Nail Art: Intricate designs and detailing",
+            "Liner Nail Art: Creating designs using fine nail art brushes",
+            "Floral Nail Art: 3D and detailed floral designs",
+            "Chrome Nails: Application and techniques for metallic chrome finishes",
+            "Cat Eye Nails: Creating the cat-eye effect with magnetic polish",
+            "Blooming Nail Art: Creating blooming or spreading designs",
+            "Rhinestone Art: Applying rhinestones in intricate patterns",
+            "Foil Art: Using foil for unique nail designs",
+            "3D Nail Art: Creating three-dimensional nail art designs",
+            "Inbuild Art: Incorporating elements into the nail design",
+            "Miniatures Art: Creating miniature designs on nails",
+            "Spider Gel Nail Art: Using spider gel for intricate designs",
+            "Embossed Nail Art: Creating raised designs on nails",
+            "Abstract Nail Art: Expressive and unconventional nail art designs",
+            "Blooming Gel Art: Advanced blooming gel techniques",
+            "Curative Nail Art Designs: Nail art for specific themes or occasions"
+          ]
+        },
+        {
+          "title": "Nail Art Composition and Design",
+          "topics": [
+            "Principles of nail art composition and design",
+            "Creating complex and detailed nail art designs"
+          ]
+        },
+        {
+          "title": "Advanced Techniques for Nail Enhancement",
+          "topics": [
+            "Advanced techniques for shaping and sculpting nails",
+            "Creating custom nail shapes and designs"
+          ]
+        },
+        {
+          "title": "Client Consultation and Trend Analysis",
+          "topics": [
+            "Advanced consultation techniques for understanding client preferences",
+            "Staying updated with the latest nail trends and designs"
+          ]
+        },
+        {
+          "title": "Salon Management and Marketing",
+          "topics": [
+            "Advanced strategies for managing a nail salon or business",
+            "Marketing and promoting advanced nail services"
+          ]
+        },
+        {
+          "title": "Health and Safety",
+          "topics": [
+            "Advanced practices for maintaining salon hygiene and sanitation",
+            "Preventing and managing nail-related infections"
+          ]
+        },
+        {
+          "title": "Advanced Nail Care and Troubleshooting",
+          "topics": [
+            "Nail care tips for maintaining healthy natural nails",
+            "Troubleshooting complex issues with nail enhancements"
+          ]
+        },
+        {
+          "title": "Final Assessment and Certification",
+          "topics": [
+            "Practical and theoretical assessment of advanced techniques",
+            "Certification as a Professional Nail Technician"
+          ]
+        }
+      ],
+      "fee": null,
+      "duration": null,
+      "batches": []
+    }
+  ],
+  "transformations": [],
+  "reviews": [
+    {
+      "quote": "She’s patient, talented and does exactly what I ask for!",
+      "attribution": "Studio client",
+      "source": "Existing studio website"
+    },
+    {
+      "quote": "She has all trending designs and she works in detail.",
+      "attribution": "Studio client",
+      "source": "Existing studio website"
+    }
+  ]
+}

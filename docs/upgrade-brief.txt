@@ -1,0 +1,760 @@
+# Nail Revolution — Premium Website Upgrade
+
+**Existing website:** https://nail-revolution.vercel.app/
+
+## 1. Objective
+
+Transform the existing Nail Revolution website into a world-class, premium, fashion-led beauty platform that reflects modern 2026 UI/UX standards.
+
+The website should feel like a combination of a luxury cosmetics brand, Pinterest's visual discovery experience and a seamless appointment-booking platform.
+
+The experience must be:
+
+- Premium and aspirational
+- Feminine, sophisticated and editorial
+- Visually immersive
+- Interactive without being gimmicky
+- Mobile-first
+- Fast, reliable, smooth and secure
+- Optimised for appointment bookings and academy enquiries
+
+Do not unnecessarily rebuild the entire project. First inspect the existing codebase, architecture, components, dependencies, assets, functionality and routes. Retain working functionality and improve the existing foundation.
+
+Act as a senior creative director, UI/UX designer, full-stack engineer and conversion optimisation specialist.
+
+## 2. Design System and Brand Identity
+
+Create a consistent luxury editorial design system across all pages.
+
+### Suggested colour palette
+
+- Deep Burgundy: #551C31
+- Warm Ivory: #F7F1E8
+- Dusty Rose: #D7B3B5
+- Champagne Gold: #B59A6D
+- Dark Charcoal: #211C1E
+
+Use the existing brand identity as the primary reference and adapt the suggested palette accordingly.
+
+Preserve the original Nail Revolution logo without modifying its proportions, typography or identity.
+
+### Typography
+
+- Headings: Cormorant Garamond or an equivalent premium editorial serif.
+- Body: Manrope or an equivalent modern sans-serif.
+- Establish consistent typography hierarchy.
+- Use responsive fluid typography.
+- Use oversized editorial headlines selectively.
+- Maintain comfortable reading sizes on mobile.
+
+### Visual principles
+
+- Generous intentional whitespace.
+- Asymmetric editorial layouts.
+- Edge-to-edge photography where appropriate.
+- Elegant transitions between sections.
+- Minimal borders and subtle shadows.
+- Carefully balanced image compositions.
+- Strong visual hierarchy.
+- Consistent spacing and alignment.
+
+Avoid generic AI-generated website aesthetics, excessive gradients, glassmorphism, unnecessary rounded cards, repetitive grids, excessive pill-shaped elements and template-like layouts.
+
+Every section should have a distinct visual composition while remaining consistent with the brand.
+
+## 3. Redesign the Hero Section
+
+Retain the headline:
+
+**Your nails. Your style. Your revolution.**
+
+Transform the hero into a cinematic luxury beauty campaign.
+
+Implement:
+
+- High-quality macro nail photography or a cinematic background video.
+- Elegant typography overlay.
+- Staggered text-reveal animation.
+- Subtle image scaling or parallax.
+- Prominent Book an Appointment CTA.
+- Secondary Explore Nail Collections CTA.
+- Verified rating and studio location indicators when data is available.
+- Responsive compositions specifically designed for mobile and desktop.
+
+Do not simply crop the desktop hero to fit mobile.
+
+If a suitable hero video is unavailable, build the video-ready component using existing photography as a fallback. Do not use broken media links or fabricated brand assets.
+
+The hero should communicate luxury and desirability within the first three seconds.
+
+## 4. Homepage Architecture
+
+Reorganise the homepage into the following customer journey:
+
+1. Cinematic hero
+2. Brand credibility and trust indicators
+3. Trending nail collections
+4. Interactive nail design experience
+5. Services and pricing
+6. Before-and-after transformations
+7. Premium studio experience
+8. Founder introduction
+9. Customer testimonials and social proof
+10. Instagram-style video gallery
+11. Nail Revolution Academy
+12. Appointment booking CTA
+13. Location, operating hours and FAQs
+14. Premium footer
+
+Avoid making every section look like a standard card grid.
+
+Design the homepage as a continuous editorial narrative that encourages users to explore, engage and book.
+
+## 5. Motion Design and Scroll Experience
+
+Introduce sophisticated motion design throughout the website.
+
+Implement where appropriate:
+
+- Staggered typography reveals.
+- Smooth image-mask transitions.
+- Subtle parallax photography.
+- Scroll-triggered image scaling.
+- Horizontal scrolling nail collections.
+- Elegant page transitions.
+- Hover-based image transformations.
+- Magnetic button interactions on desktop.
+- Smooth navigation transitions.
+- Subtle animated section headings.
+- Interactive cursor effects only where genuinely useful.
+
+Consider adding a lightweight 3D or layered visual element featuring a nail polish bottle, brush or nail design.
+
+Use GSAP, Motion or native CSS animations depending on the existing technology stack. Avoid installing multiple competing animation libraries.
+
+Motion should communicate sophistication, not distract from the content.
+
+Requirements:
+
+- Target smooth 60 FPS interactions on capable devices.
+- Respect prefers-reduced-motion.
+- Avoid scroll hijacking.
+- Avoid animation-induced layout shifts.
+- Disable computationally expensive effects on low-powered devices.
+- Clean up animation listeners and resources correctly.
+- Ensure touch interactions work naturally.
+
+Do not sacrifice performance for visual effects.
+
+## 6. Trending Nail Collections
+
+Create a premium, visually immersive nail discovery section inspired by luxury fashion lookbooks and Pinterest.
+
+Include categories such as:
+
+- Cat Eye
+- Chrome
+- French Tips
+- Bridal Nails
+- Minimalist Nails
+- Gel Extensions
+- Seasonal Collections
+- Custom Nail Art
+
+Use existing approved brand photography.
+
+Implement:
+
+- Swipeable mobile galleries.
+- Horizontal editorial collections.
+- Category filters.
+- Large image previews.
+- Individual nail design details.
+- Save or select design functionality.
+- Book This Look CTA.
+- Optional sharing functionality.
+
+Selecting a nail design should carry its information into the booking journey.
+
+Make this experience feel like browsing a fashion collection rather than browsing a traditional service catalogue.
+
+## 7. Upgrade the Existing Interactive Nail Customiser
+
+Retain and significantly improve the existing nail customisation functionality.
+
+Allow customers to customise:
+
+- Nail shape
+- Nail length
+- Nail colour
+- Nail finish
+- Nail art style
+- Skin tone for preview purposes
+
+Include:
+
+### Nail shapes
+
+Almond, Oval, Square, Coffin, Stiletto and Round.
+
+### Nail finishes
+
+Gloss, Matte, Chrome, Cat Eye, Glitter and French Tip.
+
+### Interactive experience
+
+- Real-time visual updates.
+- Realistic nail previews where supported by available assets.
+- Smooth transitions between selections.
+- Responsive colour swatches.
+- Reset functionality.
+- Save My Look functionality.
+- Share My Look functionality.
+- Book This Look functionality.
+
+The selected configuration must be transferred into the appointment booking flow.
+
+Avoid cartoon-like or unrealistic graphics. Use realistic layered assets, SVG, Canvas or other appropriate technologies based on available resources.
+
+Build the architecture to support future AI-powered photo-based virtual nail try-ons, but do not implement a misleading AI demo or introduce an external paid AI dependency without approval.
+
+## 8. Service Catalogue
+
+Upgrade the services section into an elegant, visually driven catalogue.
+
+Each service should support:
+
+- Service name
+- High-quality photograph
+- Short description
+- Starting price
+- Estimated duration
+- Available styles
+- Service benefits
+- Book Now CTA
+
+Use existing verified pricing information.
+
+Support promotional offers such as Cat Eye Extensions at 1,499 onwards, only if confirmed as an active offer.
+
+Never fabricate prices, durations, customer statistics or promotional offers.
+
+Create individual SEO-friendly service pages where appropriate.
+
+The service catalogue should be easy to maintain through structured data or the existing CMS/backend.
+
+## 9. Before-and-After Transformation Experience
+
+Create an interactive transformation section.
+
+Implement:
+
+- Draggable before-and-after image comparison.
+- Touch-friendly interactions.
+- Keyboard-accessible controls.
+- Multiple transformation examples.
+- Relevant service details.
+- Book This Transformation CTA.
+
+Use genuine paired customer transformation images.
+
+If suitable paired images are unavailable, implement the reusable component and clearly identify the required assets in the development handover. Do not fabricate customer transformations.
+
+## 10. Appointment Booking System
+
+Audit the existing booking functionality and turn it into a production-ready customer journey.
+
+### Booking flow
+
+Step 1: Select service.
+
+Step 2: Select nail design or attach a reference image, if desired.
+
+Step 3: Select preferred date and genuinely available time slot.
+
+Step 4: Enter name and mobile number.
+
+Step 5: Review appointment details.
+
+Step 6: Confirm booking.
+
+Step 7: Receive appointment confirmation.
+
+Support:
+
+- Real-time availability when backend data is connected.
+- Configurable operating hours.
+- Service-specific durations.
+- Appointment conflict prevention.
+- Booking confirmation.
+- Rescheduling.
+- Cancellation.
+- Appointment status tracking.
+- Optional advance payment architecture.
+- Customer reference image uploads.
+
+Ensure that appointment availability is validated server-side and that simultaneous requests cannot result in double bookings.
+
+If no live booking backend is configured, implement an honest appointment-request flow instead of displaying fake availability or falsely confirming appointments.
+
+Do not introduce payment gateways, SMS providers or paid services without identifying the necessary credentials and obtaining approval.
+
+## 11. Backend and Admin Dashboard
+
+Inspect the existing backend before introducing new infrastructure.
+
+Extend the current system where possible to support:
+
+- Customer management
+- Appointment management
+- Calendar view
+- Appointment status updates
+- Service management
+- Pricing management
+- Studio operating hours
+- Blocked appointment slots
+- Gallery management
+- Promotional offer management
+- Academy course management
+- Academy enquiry management
+- Customer feedback
+- Booking and enquiry analytics
+
+Protect all administrative routes through proper authentication and server-side authorisation.
+
+Use role-based permissions if multiple administrators are supported.
+
+Ensure all website-facing content can be updated without unnecessarily modifying source code.
+
+If no backend currently exists, document the proposed architecture and required configuration before selecting an infrastructure provider.
+
+## 12. WhatsApp and Big Funnel Integration
+
+Make the website integration-ready for Big Funnel CRM and WhatsApp automation.
+
+Create a secure server-side integration layer supporting events such as:
+
+- New booking request
+- Appointment confirmed
+- Appointment rescheduled
+- Appointment cancelled
+- Appointment reminder
+- Appointment completed
+- Feedback request
+- Academy enquiry
+- Marketing opt-in
+
+Support future CRM integration for:
+
+- Lead capture
+- Customer records
+- Automated appointment reminders
+- Repeat customer campaigns
+- Birthday offers
+- Customer feedback collection
+- Re-engagement campaigns
+
+Use environment variables for integration credentials.
+
+Never expose API keys or authentication tokens in frontend code.
+
+If Big Funnel API documentation or credentials are unavailable, implement a clean integration interface and document the required payloads and configuration. Do not pretend the integration is functional.
+
+Add a functional WhatsApp enquiry CTA using the verified business phone number.
+
+Avoid intrusive floating elements that interfere with mobile navigation.
+
+## 13. Nail Revolution Academy
+
+Treat the Academy as a separate customer journey with its own dedicated visual identity within the overall brand.
+
+The studio is for customers seeking nail services.
+
+The academy is for aspiring nail technicians seeking professional training.
+
+Create a premium academy landing page featuring:
+
+- Aspirational academy hero.
+- Founder or instructor introduction.
+- Basic course.
+- Advanced course.
+- Pro Nail Technician course.
+- Course curriculum.
+- Course duration.
+- Verified course fees.
+- Upcoming batches.
+- Practical training details.
+- Student work.
+- Student testimonials.
+- Certification information.
+- Career opportunities.
+- Frequently asked questions.
+- Download brochure CTA.
+- Enquire Now CTA.
+
+Create individual course pages with dedicated enquiry forms.
+
+Do not invent fees, batch dates, certification claims, employment guarantees or student success stories.
+
+Optimise the academy funnel separately from salon appointment bookings.
+
+## 14. Social Proof and Instagram Experience
+
+Create a premium visual social section that showcases the real Nail Revolution experience.
+
+Include:
+
+- Instagram-inspired vertical reel cards.
+- Customer nail transformations.
+- Studio interiors.
+- Behind-the-scenes content.
+- Nail technicians at work.
+- Customer testimonials.
+- Verified Google reviews.
+- Links to official social media accounts.
+
+Use lightweight video thumbnails and load videos only when required.
+
+Do not autoplay multiple videos simultaneously.
+
+Do not embed an entire heavy Instagram feed if a lightweight curated gallery achieves a better experience.
+
+Never generate fake reviews, ratings or customer testimonials.
+
+## 15. Mobile-First Navigation
+
+Redesign navigation specifically for mobile behaviour.
+
+Introduce an elegant sticky bottom navigation with:
+
+- Home
+- Explore
+- Book
+- WhatsApp
+
+Highlight the booking action without making the navigation visually intrusive.
+
+Ensure:
+
+- Touch targets are at least 44 × 44 CSS pixels where practical.
+- Bottom navigation respects device safe areas.
+- No horizontal overflow.
+- No overlapping floating buttons.
+- Navigation does not hide page content.
+- Forms are easy to complete with one hand.
+- Keyboard interactions do not break layouts.
+- Important CTAs remain accessible.
+- Booking can be initiated from every major page.
+
+Create a separate, premium desktop navigation experience.
+
+## 16. Website Performance
+
+Performance is a non-negotiable requirement.
+
+Optimise the website to achieve the following targets where feasible:
+
+- Mobile Lighthouse Performance: 90+
+- Accessibility: 95+
+- Best Practices: 95+
+- SEO: 95+
+- Largest Contentful Paint: 2.5 seconds or less
+- Interaction to Next Paint: 200 ms or less
+- Cumulative Layout Shift: 0.1 or less
+
+These are targets, not results to claim without testing.
+
+Implement:
+
+- Responsive image sizes.
+- WebP and AVIF where supported.
+- Proper image dimension declarations.
+- Lazy loading below-the-fold images.
+- Prioritised hero asset loading.
+- Video compression.
+- Video poster fallbacks.
+- Font optimisation and sensible font loading.
+- Route-based code splitting.
+- Dynamic loading of heavy interactive components.
+- Removal of unused dependencies where safe.
+- Efficient caching.
+- Server rendering or static generation where appropriate.
+- Minimal unnecessary client-side JavaScript.
+
+Avoid loading heavy 3D models, video assets or animation libraries globally.
+
+Use progressive enhancement so essential functionality works independently of decorative animations.
+
+## 17. SEO and Local Discovery
+
+Improve search engine visibility for relevant Bengaluru nail salon and nail academy searches.
+
+Implement:
+
+- Unique page titles.
+- Relevant meta descriptions.
+- Canonical URLs.
+- Open Graph metadata.
+- Social sharing previews.
+- XML sitemap.
+- Correct robots.txt configuration.
+- Semantic HTML.
+- Proper heading hierarchy.
+- Descriptive image alt text.
+- Internal linking.
+- Breadcrumb navigation where useful.
+- LocalBusiness and appropriate beauty business structured data.
+- Relevant service and course structured data where valid.
+
+Target relevant searches naturally, including nail salon in Bangalore, nail extensions, bridal nail art, cat eye nails and nail technician courses.
+
+Do not keyword-stuff.
+
+Include verified business details, location, Google Maps directions, contact information and operating hours.
+
+Keep staging deployments out of search engine indexes. Configure indexing appropriately for the final production domain.
+
+## 18. Analytics and Conversion Tracking
+
+Prepare the website for:
+
+- Google Analytics 4
+- Meta Pixel
+- Google Ads conversion tracking
+- UTM attribution
+- CRM lead attribution
+
+Track meaningful events:
+
+- Book Appointment Click
+- Booking Started
+- Booking Requested
+- Booking Confirmed
+- WhatsApp Click
+- Service Viewed
+- Nail Design Selected
+- Nail Look Saved
+- Academy Enquiry
+- Brochure Download
+- Directions Click
+
+Distinguish between a submitted booking request and an actual confirmed appointment.
+
+Avoid duplicate conversion events.
+
+Implement appropriate privacy consent controls.
+
+Do not send customer phone numbers, names or other personal information to analytics platforms without a valid, compliant implementation.
+
+## 19. Security and Reliability
+
+Audit and improve the application's security.
+
+Implement where applicable:
+
+- Server-side input validation.
+- Secure authentication.
+- Server-side authorisation.
+- API rate limiting.
+- Spam prevention.
+- Secure file upload validation.
+- Appropriate file-size limits.
+- Secure database access policies.
+- Protection against injection vulnerabilities.
+- Protection against cross-site scripting.
+- CSRF protection where applicable.
+- Secure HTTP headers.
+- Environment variable management.
+- Error logging without exposing sensitive data.
+- Reliable API error handling.
+- Database integrity constraints.
+- Booking idempotency.
+- Backup and recovery documentation.
+
+Do not expose credentials, administrative information, internal API errors or customer data.
+
+Do not introduce breaking infrastructure changes without documenting them.
+
+Do not delete existing production data.
+
+## 20. Accessibility
+
+Follow WCAG 2.2 AA principles where feasible.
+
+Ensure:
+
+- Sufficient text contrast.
+- Visible keyboard focus indicators.
+- Accessible form labels.
+- Meaningful validation messages.
+- Screen-reader-friendly navigation.
+- Accessible interactive sliders and galleries.
+- Keyboard-accessible customiser controls.
+- Reduced-motion support.
+- Correct semantic structure.
+- Responsive text sizing.
+
+Decorative animations must never prevent users from accessing content or completing a booking.
+
+## 21. Content Cleanup
+
+Review every public-facing page.
+
+Remove:
+
+- Internal development notes.
+- Private redesign preview notices.
+- References to the previous website that are not relevant to customers.
+- Placeholder text.
+- Unfinished feature descriptions.
+- Debug information.
+- Duplicate content.
+- Broken links.
+- Non-functional buttons.
+
+Rewrite content to be concise, sophisticated, customer-focused and conversion-oriented.
+
+Avoid generic AI copy and unnecessary marketing jargon.
+
+## 22. Responsive Testing
+
+Test the entire experience at representative viewport widths:
+
+- 360px
+- 390px
+- 430px
+- 768px
+- 1024px
+- 1440px
+- 1920px
+
+Check:
+
+- Mobile Safari
+- Android Chrome
+- Desktop Chrome
+- Safari
+- Firefox where supported
+
+Use Playwright or existing testing infrastructure where appropriate.
+
+Capture screenshots of major pages at mobile and desktop widths.
+
+Review screenshots visually and fix layout, alignment, spacing, typography and responsiveness issues.
+
+Do not consider the design complete merely because the application compiles successfully.
+
+## 23. Asset Management
+
+Reuse the existing approved Nail Revolution brand assets wherever possible.
+
+Do not replace original logos, authentic customer images or studio photography with generic assets unnecessarily.
+
+Create an asset requirements document for any missing visuals, including:
+
+- Cinematic hero video.
+- Macro nail photographs.
+- Transparent nail polish product assets.
+- Nail customiser layers.
+- Before-and-after images.
+- Studio interior photographs.
+- Founder portraits.
+- Academy training photographs.
+- Customer testimonial videos.
+- Vertical Instagram reels.
+
+For every required asset, specify recommended dimensions, aspect ratio, format, composition and intended website placement.
+
+Use existing approved assets as temporary fallbacks.
+
+## 24. Development Workflow
+
+Execute the work in the following order.
+
+### Phase 1 — Audit
+
+Inspect the existing repository, architecture, routes, dependencies, assets, design system, backend and deployment configuration.
+
+Identify broken functionality, performance bottlenecks, security issues and design inconsistencies.
+
+Establish a baseline before making significant changes.
+
+### Phase 2 — Design Foundation
+
+Implement the design system, typography, spacing, colour tokens, reusable UI components and responsive navigation.
+
+### Phase 3 — Premium Frontend
+
+Upgrade the hero, homepage, nail collections, service pages, interactive customiser, academy, social proof and motion design.
+
+### Phase 4 — Functional Systems
+
+Improve appointment booking, backend functionality, administration, enquiry handling and integration architecture.
+
+### Phase 5 — Optimisation
+
+Implement performance improvements, SEO, accessibility, analytics and security enhancements.
+
+### Phase 6 — Testing and Quality Assurance
+
+Run available linting, type checking, unit tests, integration tests, production builds and browser-based end-to-end tests.
+
+Fix discovered issues.
+
+Compare the updated experience against the original baseline.
+
+## 25. Engineering Guidelines
+
+- Follow the existing project's technology stack unless a migration is genuinely necessary.
+- Use reusable and maintainable components.
+- Avoid unnecessary dependencies.
+- Avoid hardcoding frequently updated business information.
+- Preserve existing working integrations.
+- Maintain compatibility with Vercel deployment.
+- Use TypeScript where supported by the project.
+- Keep business logic separate from presentation.
+- Maintain consistent coding conventions.
+- Avoid unnecessary complexity.
+- Do not overwrite existing environment variables.
+- Do not commit secrets.
+- Do not automatically deploy unreviewed changes to production.
+- Use a separate development branch where possible.
+- Implement safe, reversible database migrations where required.
+
+## 26. Final Deliverables
+
+After implementation, provide:
+
+1. Summary of all completed improvements.
+2. List of modified and newly created pages.
+3. Before-and-after screenshots.
+4. Mobile and desktop previews.
+5. Performance audit results.
+6. Accessibility audit results.
+7. SEO improvements.
+8. Security improvements.
+9. Functional testing results.
+10. Backend and database changes.
+11. Environment variables required.
+12. External integrations requiring credentials.
+13. Missing brand assets and verified business information.
+14. Remaining limitations and known issues.
+15. Production deployment readiness checklist.
+
+Clearly distinguish between implemented functionality, placeholder components, mocked functionality and features requiring external configuration.
+
+Do not claim that something is functional unless it has actually been implemented and tested.
+
+## Final Creative Direction
+
+The final website should feel like an internationally recognised premium beauty brand rather than a local salon using a generic website template.
+
+Use the editorial sophistication of luxury fashion brands, the visual discovery of Pinterest, the interaction quality of Apple product pages and the simplicity of modern appointment-booking platforms as inspiration.
+
+Do not directly copy their layouts or proprietary assets.
+
+Prioritise originality, brand consistency, customer experience and actual business conversions.
+
+Begin by auditing the existing repository and then proceed with implementation. Do not stop after producing an improvement plan. Make the actual code changes, test them and present the improved website for review.
+
+Proceed autonomously with safe, reversible improvements. Request approval only for paid services, missing credentials, destructive changes or irreversible production actions.
