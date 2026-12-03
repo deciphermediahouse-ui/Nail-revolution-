@@ -59,3 +59,12 @@ label{display:block;font-size:12px;margin-top:22px}input,select,textarea{display
 .signature-location>a{min-height:32px;display:flex;align-items:center}
 @media(min-width:1050px){.signature-services br{display:none}.signature-services>a{padding-bottom:30px}.signature-title{font-size:36px}}
 @media(max-width:650px){.signature-band{padding:26px 0 14px}.signature-services>a{padding:0 14px 22px}.signature-services>a:first-child{padding-left:0}.signature-services>a:last-child{padding-right:0}.signature-number{font-size:7px;letter-spacing:1.1px;margin-bottom:12px}.signature-title{font-size:clamp(18px,5vw,22px);line-height:1.2;letter-spacing:-.3px;white-space:nowrap}.signature-location{padding-top:11px;gap:12px;letter-spacing:.8px;font-size:7px}.signature-location>span{font-size:13px}.signature-location>a{min-height:30px}}
+/* Compact campaign signature. */
+.signature-band{padding:24px 0 12px}
+.signature-services>a{padding-bottom:18px}
+.signature-number{margin-bottom:9px;font-size:8px}
+.signature-title{font-size:30px;line-height:1.08}
+.signature-location{padding-top:9px}
+.signature-location>span{font-size:14px}
+@media(min-width:1050px){.signature-services>a{padding-bottom:18px}.signature-title{font-size:29px}}
+@media(max-width:650px){.signature-band{padding:17px 0 9px}.signature-services>a{padding-bottom:14px}.signature-number{font-size:6px;margin-bottom:7px}.signature-title{font-size:clamp(16px,4.5vw,19px);line-height:1.1}.signature-location{padding-top:6px}.signature-location>span{font-size:11px}.signature-location>a{min-height:24px;font-size:6px}}
