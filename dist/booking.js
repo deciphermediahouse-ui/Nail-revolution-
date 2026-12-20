@@ -1,25 +1,99 @@
-const form=document.querySelector('#booking-form');
-if(form){
- const {toast,track}=window.NR;const sections=[...form.querySelectorAll('[data-step]')];let step=0,referenceUrl,summary='';
- const query=new URLSearchParams(location.search),chosen=query.get('service');if([...form.elements.service.options].some(o=>o.value===chosen))form.elements.service.value=chosen;
- if(query.get('style'))form.elements.remarks.value=query.get('style').slice(0,1500);
- const now=new Date(),dateString=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;form.elements.date.min=dateString(now);
- let started=false;form.addEventListener('input',()=>{if(!started){track('booking_started');started=true}},{once:true});
- function show(next){step=next;sections.forEach((s,i)=>s.hidden=i!==step);form.querySelectorAll('.booking-progress li').forEach((item,i)=>{if(i===step)item.setAttribute('aria-current','step');else item.removeAttribute('aria-current')});sections[step].querySelector('h2').setAttribute('tabindex','-1');sections[step].querySelector('h2').focus({preventScroll:true});form.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})}
- function valid(){for(const input of sections[step].querySelectorAll('input,select,textarea'))if(!input.checkValidity()){input.reportValidity();return false}return !form.querySelector('#file-error').textContent}
- function review(){const data=new FormData(form);const fields=[['Service',form.elements.service.selectedOptions[0].text],['Your look',data.get('remarks')||'Discuss with my artist'],['Preferred date',data.get('date')],['Time preference',data.get('time')],['Name',data.get('name')],['Mobile',data.get('phone')]];
-  const dl=form.querySelector('#request-summary');dl.replaceChildren();for(const[label,value]of fields){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value;dl.append(dt,dd)}
-  summary='Hello Nail Revolution, I would like to request an appointment.\n\n'+fields.map(([a,b])=>`${a}: ${b}`).join('\n')+(form.elements.reference.files.length?'\nI have a reference image to attach.':'')+'\n\nPlease confirm availability and pricing.';
-  form.querySelector('#send-request').href='https://wa.me/919986153243?text='+encodeURIComponent(summary);
- }
- form.querySelectorAll('[data-next]').forEach(button=>button.addEventListener('click',()=>{if(!valid())return;if(step===1){const n=String(form.elements.phone.value).replace(/\D/g,'');if(n.length<10||n.length>13){form.elements.phone.setCustomValidity('Enter a valid mobile number including country code if needed.');form.elements.phone.reportValidity();return}if(form.elements.date.value<form.elements.date.min){form.elements.date.setCustomValidity('Choose today or a future date.');form.elements.date.reportValidity();return}review()}show(Math.min(step+1,2))}));
- form.elements.phone.addEventListener('input',()=>form.elements.phone.setCustomValidity(''));form.elements.date.addEventListener('input',()=>form.elements.date.setCustomValidity(''));
- form.querySelectorAll('[data-back]').forEach(button=>button.addEventListener('click',()=>show(Math.max(0,step-1))));form.addEventListener('submit',event=>event.preventDefault());
- form.elements.reference.addEventListener('change',async()=>{const file=form.elements.reference.files[0],preview=form.querySelector('#reference-preview'),error=form.querySelector('#file-error');if(referenceUrl)URL.revokeObjectURL(referenceUrl);preview.hidden=true;error.textContent='';if(!file)return;if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>5*1024*1024){error.textContent='Choose a JPG, PNG or WebP image smaller than 5 MB.';form.elements.reference.value='';return}
-  const bytes=new Uint8Array(await file.slice(0,12).arrayBuffer());const match=(file.type==='image/jpeg'&&bytes[0]===255&&bytes[1]===216)||(file.type==='image/png'&&bytes[0]===137&&bytes[1]===80&&bytes[2]===78)||(file.type==='image/webp'&&String.fromCharCode(...bytes.slice(0,4))==='RIFF'&&String.fromCharCode(...bytes.slice(8,12))==='WEBP');if(!match){error.textContent='This file does not match its image format. Choose another image.';form.elements.reference.value='';return}referenceUrl=URL.createObjectURL(file);preview.src=referenceUrl;preview.hidden=false;
- });
- form.querySelector('#copy-request').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(summary);toast('Request copied. Share it with the studio.')}catch{toast('Copy is unavailable. Use Send via WhatsApp.')}});
- // Opening WhatsApp is an enquiry handoff, never a successful submission or confirmation.
- form.querySelector('#send-request').addEventListener('click',()=>{track('whatsapp_click');form.querySelector('#request-status').textContent='Finish sending your message in WhatsApp. The studio will confirm your appointment.'});
- window.addEventListener('pagehide',()=>{if(referenceUrl)URL.revokeObjectURL(referenceUrl)},{once:true});
+const appointmentForm = document.querySelector('#booking-form');
+const phoneDialog = document.querySelector('#booking-phone');
+const phoneForm = document.querySelector('#booking-phone-form');
+const { track } = window.NR;
+const query = new URLSearchParams(location.search);
+const { service, date, reference, remarks } = appointmentForm.elements;
+const phone = phoneForm.elements.phone;
+const extras = document.querySelector('#booking-extras');
+const preview = document.querySelector('#reference-preview');
+const fileError = document.querySelector('#file-error');
+let referenceUrl;
+let validatingImage = false;
+
+const requestedService = query.get('service');
+if ([...service.options].some(option => option.value === requestedService)) {
+  service.value = requestedService;
 }
+if (query.get('style')) {
+  remarks.value = query.get('style').slice(0, 1500);
+  extras.open = true;
+}
+
+const today = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit'
+}).formatToParts(new Date());
+date.min = ['year','month','day'].map(type => today.find(part => part.type === type).value).join('-');
+
+appointmentForm.addEventListener('input', () => track('booking_started'), { once: true });
+appointmentForm.addEventListener('submit', event => {
+  event.preventDefault();
+  if (validatingImage) {
+    extras.open = true;
+    reference.focus();
+    return;
+  }
+  phoneDialog.showModal();
+});
+
+phone.addEventListener('input', () => phone.setCustomValidity(''));
+phoneForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const number = phone.value.trim();
+  const digits = number.replace(/\D/g, '');
+  if (!/^\+?[\d ()-]+$/.test(number) || digits.length < 10 || digits.length > 15) {
+    phone.setCustomValidity('Enter a valid mobile number, with country code if needed.');
+    phone.reportValidity();
+    return;
+  }
+
+  const details = new FormData(appointmentForm);
+  const lines = [
+    'Hello Nail Revolution, I’d like to book an appointment.',
+    '',
+    'Service: ' + service.selectedOptions[0].text,
+    'Name: ' + details.get('name').trim(),
+    'Mobile: ' + number
+  ];
+  if (date.value) lines.push('Preferred date: ' + date.value);
+  lines.push('Preferred time: ' + details.get('time'));
+  if (remarks.value.trim()) lines.push('Inspiration: ' + remarks.value.trim());
+  if (reference.files.length) lines.push('I have a reference photo to attach.');
+  lines.push('', 'Please confirm availability and pricing.');
+  const destination = new URL(phoneForm.dataset.whatsapp);
+  destination.searchParams.set('text', lines.join('\n'));
+  track('whatsapp_click');
+  location.href = destination.href;
+});
+
+reference.addEventListener('change', async () => {
+  const file = reference.files[0];
+  if (referenceUrl) URL.revokeObjectURL(referenceUrl);
+  preview.hidden = true;
+  fileError.textContent = '';
+  validatingImage = Boolean(file);
+  if (!file) return;
+
+  try {
+    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type) || file.size > 5 * 1024 * 1024) {
+      throw new Error('Choose a JPG, PNG or WebP image up to 5 MB.');
+    }
+    const bytes = new Uint8Array(await file.slice(0, 12).arrayBuffer());
+    if (reference.files[0] !== file) return;
+    const valid = (file.type === 'image/jpeg' && bytes[0] === 255 && bytes[1] === 216)
+      || (file.type === 'image/png' && bytes[0] === 137 && bytes[1] === 80 && bytes[2] === 78)
+      || (file.type === 'image/webp' && String.fromCharCode(...bytes.slice(0, 4)) === 'RIFF'
+        && String.fromCharCode(...bytes.slice(8, 12)) === 'WEBP');
+    if (!valid) throw new Error('This file does not match its image format.');
+    referenceUrl = URL.createObjectURL(file);
+    preview.src = referenceUrl;
+    preview.hidden = false;
+  } catch (error) {
+    if (reference.files[0] === file) {
+      fileError.textContent = `${error.message} You can continue without a photo.`;
+      reference.value = '';
+    }
+  } finally {
+    if (reference.files[0] === file || !reference.files.length) validatingImage = false;
+  }
+});

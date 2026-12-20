@@ -7,7 +7,7 @@ export function validateRequest(input, today=new Date().toISOString().slice(0,10
   const name=text('name',80),phone=text('phone',18),date=text('date',10),service=text('service',40),time=text('time',20);
   if(!/^\+?[0-9 ()-]+$/.test(phone)||phone.replace(/\D/g,'').length<10||phone.replace(/\D/g,'').length>13)throw new Error('invalid_phone');
   if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(Date.parse(date+'T00:00:00Z'))||new Date(date+'T00:00:00Z').toISOString().slice(0,10)!==date||date<today)throw new Error('invalid_date');
-  if(!['gel-polish','nail-extensions','custom-nail-art','nail-care','consultation'].includes(service))throw new Error('invalid_service');
+  if(!['gel-polish','nail-extensions','custom-nail-art','nail-care','lashes','consultation'].includes(service))throw new Error('invalid_service');
   if(!['Morning','Afternoon','Evening','Flexible'].includes(time))throw new Error('invalid_time');
   if(input.consent!==true)throw new Error('consent_required');
   if(input.remarks!==undefined&&typeof input.remarks!=='string')throw new Error('invalid_remarks');

@@ -90,6 +90,21 @@
       ],
       "price": null,
       "duration": null
+    },
+    {
+      "slug": "lashes",
+      "name": "Lashes",
+      "description": "Tell us the lash look you have in mind, from subtle definition to a fuller finish. The studio can advise on available options and what suits you.",
+      "styles": [
+        "Natural definition",
+        "Fuller-looking lashes"
+      ],
+      "benefits": [
+        "Share your preferred look",
+        "Ask about available treatments and aftercare"
+      ],
+      "price": null,
+      "duration": null
     }
   ],
   "designs": [

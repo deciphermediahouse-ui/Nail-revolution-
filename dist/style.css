@@ -68,3 +68,141 @@ label{display:block;font-size:12px;margin-top:22px}input,select,textarea{display
 .signature-location>span{font-size:14px}
 @media(min-width:1050px){.signature-services>a{padding-bottom:18px}.signature-title{font-size:29px}}
 @media(max-width:650px){.signature-band{padding:17px 0 9px}.signature-services>a{padding-bottom:14px}.signature-number{font-size:6px;margin-bottom:7px}.signature-title{font-size:clamp(16px,4.5vw,19px);line-height:1.1}.signature-location{padding-top:6px}.signature-location>span{font-size:11px}.signature-location>a{min-height:24px;font-size:6px}}
+/* Finished lookbook cards and a compact mobile design workspace. */
+.signature-band{padding-top:18px;padding-bottom:9px}
+.signature-services>a{padding-bottom:14px}
+.signature-location{justify-content:center;padding-top:7px}
+.signature-location>span{font:500 8px/1.5 var(--sans);letter-spacing:1.6px;text-transform:uppercase;color:#dac3c3}
+#collections .section-heading{margin-bottom:28px}
+.collection-rail{align-items:stretch;padding:0 0 4px;scrollbar-width:thin;scrollbar-color:#bda6aa transparent}
+.look-card{display:flex;flex-direction:column;background:#fcf8f2;border:1px solid #ddd0c8}
+.look-media{position:relative}
+.look-card .image-button{aspect-ratio:4/4.5}
+.look-card .view-image{left:14px;right:auto;bottom:14px;font-size:10px;padding:7px 12px}
+.look-card .save-look{position:absolute;right:12px;top:12px;display:flex;align-items:center;gap:6px;justify-content:center;min-width:44px;min-height:44px;padding:8px 10px;border:1px solid #f7f1e8aa;background:#fbf6efeF;color:var(--wine);font-size:10px;z-index:2}
+.save-look svg{width:16px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5}
+.save-look[aria-pressed=true] svg{fill:var(--wine)}
+.look-content{padding:20px;display:flex;flex-direction:column;flex:1}
+.look-card .look-info{display:block;margin:0}
+.look-card .look-info .eyebrow{display:block;margin-bottom:8px;font-size:8px}
+.look-card .look-info h3{font-size:clamp(25px,2.2vw,34px);line-height:1.12;letter-spacing:-.6px;min-height:2.25em}
+.look-description{font-size:12px;line-height:1.6;min-height:3.2em;margin-top:12px}
+.look-content>.button{width:100%;margin-top:22px;min-height:44px;font-size:11px;background:transparent}
+.look-content>.button:hover{background:var(--wine);color:white}
+.collection-footer{margin-top:24px;display:flex;align-items:center;gap:20px}
+.collection-navigation{display:flex;align-items:center;gap:15px;font-size:10px;min-height:44px}
+.collection-navigation button{border:1px solid var(--line);background:transparent;min-height:44px;padding:8px 12px;font-size:10px}
+.collection-navigation button:disabled{opacity:.35}
+.collection-count{min-width:72px;text-align:center}
+.collection-footer>.text-link{margin-left:auto;font-size:11px}
+.whatsapp-float{position:fixed;z-index:45;right:26px;bottom:26px;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#176f50;color:white;box-shadow:0 4px 18px #211c1e24;border:1px solid #ffffff66;transition:background .2s,transform .2s}
+.whatsapp-float svg{width:26px;height:26px;display:block}
+.whatsapp-tooltip{position:absolute;right:calc(100% + 12px);white-space:nowrap;padding:9px 13px;font-size:11px;background:var(--ink);color:white;opacity:0;transform:translateX(6px);pointer-events:none;transition:opacity .2s,transform .2s}
+.whatsapp-float:hover,.whatsapp-float:focus-visible{background:#0c583d;transform:translateY(-2px)}
+.whatsapp-float:hover .whatsapp-tooltip,.whatsapp-float:focus-visible .whatsapp-tooltip{opacity:1;transform:translateX(0)}
+.editor-tabs,.mobile-look-tools,.studio-mobile-title{display:none}
+.editor-panel{margin:0}
+@media(max-width:800px){.mobile-nav{grid-template-columns:repeat(3,1fr)}.whatsapp-float{width:48px;height:48px;right:16px;bottom:calc(80px + env(safe-area-inset-bottom))}.custom-controls{display:block}}
+@media(max-width:650px){
+ .signature-band{padding-top:14px;padding-bottom:8px}.signature-services>a{padding-bottom:11px}.signature-location>span{font-size:7px;letter-spacing:1.2px}
+ #collections .section-heading h2{font-size:34px;line-height:1.08}
+ #collections .section-heading>p{margin-top:15px;font-size:13px;line-height:1.6}
+ #collections .filter-bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 8px;overflow:visible;border:0;margin-bottom:16px;padding:0}
+ #collections .filter-bar button{white-space:normal;min-height:44px;font-size:10px;border:1px solid var(--line);padding:6px 3px}
+ #collections .filter-bar button[aria-pressed=true]{color:white;background:var(--wine);border-color:var(--wine)}
+ .collection-rail{grid-auto-columns:100%;gap:16px;scrollbar-width:none}
+ .collection-rail::-webkit-scrollbar{display:none}
+ .look-card .image-button{aspect-ratio:4/3.3}
+ .look-content{padding:17px}
+ .look-card .look-info h3{font-size:29px;min-height:0}
+ .look-description{min-height:0;font-size:12px;margin-top:10px}
+ .look-content>.button{margin-top:16px}
+ .look-card .save-look{right:10px;top:10px;min-height:44px;padding:8px 10px}
+ .collection-footer{display:block;margin-top:16px}
+ .collection-navigation{justify-content:space-between}
+ .collection-footer>.text-link{font-size:10px;display:table;margin:12px auto 0;text-align:center}
+ .design-studio{padding:18px 0;scroll-margin-top:0}
+ .design-studio .section-heading{margin-bottom:12px}
+ .design-studio .section-heading>.p,.design-studio .section-heading>p{display:none}
+ .design-studio .section-heading .eyebrow{font-size:8px;margin-bottom:5px}
+ .studio-desktop-title{display:none}.studio-mobile-title{display:inline}
+ .design-studio .section-heading h2{font-size:29px;line-height:1.15;letter-spacing:-.7px}
+ .customizer-layout{gap:10px}
+ .custom-preview{height:142px;padding:8px 12px;display:flex;flex-direction:column;justify-content:center}
+ .custom-preview>.eyebrow{font-size:7px;line-height:1.2}
+ .custom-preview svg{height:94px;max-height:94px;flex-shrink:1}
+ .custom-preview #style-name{font-size:10px;line-height:1.4;margin:0}
+ .custom-preview small,.preview-actions{display:none}
+ .custom-controls{display:flex;flex-direction:column}
+ .editor-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-bottom:10px}
+ .editor-tabs button{min-height:44px;border:0;border-bottom:2px solid #baa3a3;background:transparent;padding:5px 2px;font-size:10px}
+ .editor-tabs button[aria-selected=true]{border-color:var(--wine);color:var(--wine);font-weight:600}
+ .editor-panel{display:none;grid-template-columns:1fr 1fr;gap:12px;min-height:116px}
+ .design-studio[data-editor-mode=shape] #editor-shape,.design-studio[data-editor-mode=colour] #editor-colour,.design-studio[data-editor-mode=detail] #editor-detail{display:grid}
+ .custom-controls fieldset{margin-bottom:8px}
+ .custom-controls legend{font-size:8px;margin-bottom:6px;letter-spacing:.8px}
+ .choice-grid{gap:4px}.choice-grid button{min-height:44px;font-size:10px;padding:5px 1px}
+ .custom-controls .actions{margin-top:6px;gap:8px;display:grid;grid-template-columns:1fr 1fr}
+ .custom-controls .actions>.button{min-height:44px;padding:10px 5px;font-size:11px}
+ .mobile-look-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:5px}
+ .mobile-look-tools>span{font-size:8px;color:var(--muted)}
+ .mobile-look-tools .text-button{font-size:10px;min-height:32px;padding:5px 0}
+ .custom-controls>#look-status{display:none}
+ body.design-editing .mobile-nav,body.design-editing .whatsapp-float,body.keyboard-open .whatsapp-float{visibility:hidden;pointer-events:none}
+}
+@media(max-width:650px) and (max-height:720px){.design-studio{padding:14px 0}.custom-preview{height:114px}.custom-preview svg{height:72px;max-height:72px}.design-studio .section-heading h2{font-size:27px}.customizer-layout{gap:7px}.editor-tabs{margin-bottom:7px}.editor-panel{min-height:111px}}
+/* Keep intrinsic video dimensions from expanding the social grid. */
+.social-layout{grid-template-columns:repeat(3,minmax(0,1fr))}
+.social-layout>*{min-width:0;max-width:100%}
+.social-layout .film{width:100%}
+.social-layout .film video{display:block;width:100%;height:auto;aspect-ratio:9/14;max-height:560px;object-fit:contain;margin-inline:auto;background:#35131f}
+@media(max-width:540px){.social-layout{grid-template-columns:repeat(2,minmax(0,1fr))}.social-layout .film video{aspect-ratio:9/14;max-height:min(52svh,400px);height:auto;object-fit:contain}}
+/* Keep the social edit photographic and contained. */
+.social-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:1000px;margin-inline:auto}
+.social-photo{min-width:0;overflow:hidden}
+.social-photo img{height:auto;aspect-ratio:4/5;object-fit:cover}
+.social-photo:last-child{margin-top:0}
+@media(max-width:540px){.social-layout{gap:12px}.social-photo img{aspect-ratio:3/4}}
+/* Spring accents and a short appointment form. */
+:root{
+  --light-blue:#e5eff6;
+  --light-pink:#f7e5eb;
+  --pista-green:#e6eddc;
+}
+.signature-band{background:var(--light-blue);color:var(--ink)}
+.signature-number,.signature-location>span{color:var(--wine)}
+.signature-services>a,.signature-location{border-color:#b4c4d0}
+.signature-services>a:hover .signature-title{color:var(--wine)}
+.design-studio{background:var(--light-pink)}
+.academy-enquiry-band{background:var(--light-blue)}
+.service-editorial article:has(a[href="lashes.html"]){
+  grid-column:1/-1;
+  background:var(--pista-green);
+  padding:24px;
+  margin-top:12px;
+}
+.service-hero.lash-hero{
+  display:block;
+  background:var(--pista-green);
+  padding:clamp(24px,5vw,64px);
+  margin-top:24px;
+}
+.appointment-page{max-width:700px;padding-top:clamp(28px,5vw,60px)}
+.appointment-page h1{font-size:clamp(36px,6vw,62px)}
+.appointment-page>.lead{margin-top:12px}
+.appointment-card{background:var(--light-blue);padding:clamp(16px,4vw,32px);margin-top:24px}
+.appointment-card label{margin:0 0 16px}
+.appointment-card .form-row label{min-width:0}
+.appointment-card input,.appointment-card select{min-width:0}
+.field-optional{color:var(--muted)}
+#booking-extras{margin:4px 0 18px}
+#booking-extras summary{cursor:pointer;padding-block:8px;font-size:13px}
+#booking-extras label:first-of-type{margin-top:12px}
+.appointment-card>.button,#booking-phone-form>.button{width:100%}
+#booking-phone{max-width:460px;background:var(--light-pink)}
+#booking-phone-form>.button{margin-top:18px}
+@media(max-width:540px){
+  .appointment-card .form-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+  .appointment-card .form-row .field-optional{display:block}
+  .appointment-card .form-row label{display:flex;flex-direction:column;justify-content:space-between}
+}
