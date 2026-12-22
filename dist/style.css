@@ -251,3 +251,17 @@ label{display:block;font-size:12px;margin-top:22px}input,select,textarea{display
  .custom-preview { height:145px; }
  .custom-preview svg { height:105px; max-height:105px; }
 }
+
+.visit-layout { grid-template-columns:1fr; }
+.footer-top .footer-visit { display:block; max-width:350px; }
+.footer-visit h2 { font-size:clamp(26px, 3vw, 38px); letter-spacing:-.5px; }
+.footer-visit address { margin-top:14px; font-style:normal; color:var(--muted); }
+.footer-visit p { margin:10px 0 4px; }
+.footer-contact-links { display:flex; flex-wrap:wrap; gap:4px 16px; margin-top:12px; }
+.footer-visit .text-link { margin-right:14px; }
+@media(max-width:800px) {
+ .footer-top .footer-visit { grid-column:1/-1; }
+}
+@media(max-width:540px) {
+ .footer-visit { font-size:13px; }
+}
