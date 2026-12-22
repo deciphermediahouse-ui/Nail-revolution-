@@ -26,3 +26,34 @@
   viewport?.addEventListener('resize',keyboard,{passive:true});document.addEventListener('focusout',()=>document.body.classList.remove('keyboard-open'));
   document.querySelectorAll('video').forEach(video=>video.addEventListener('play',()=>document.querySelectorAll('video').forEach(other=>{if(other!==video)other.pause()})));
 })();
+
+document.querySelectorAll('.reviews').forEach(section => {
+  const rail = section.querySelector('.review-rail');
+  if (!rail || rail.children.length < 2) return;
+
+  const controls = section.querySelector('.review-controls');
+  const previous = controls.querySelector('[data-review-prev]');
+  const next = controls.querySelector('[data-review-next]');
+  const counter = controls.querySelector('[data-review-count]');
+  const cards = [...rail.children];
+  let current = 0;
+
+  function update() {
+    current = Math.min(cards.length - 1, Math.round(rail.scrollLeft / rail.clientWidth));
+    previous.disabled = current === 0;
+    next.disabled = current === cards.length - 1;
+    counter.textContent = `${current + 1} / ${cards.length}`;
+  }
+
+  function move(direction) {
+    const destination = Math.max(0, Math.min(current + direction, cards.length - 1));
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    rail.scrollTo({left: destination * rail.clientWidth, behavior: reduced ? 'instant' : 'smooth'});
+  }
+
+  previous.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+  rail.addEventListener('scroll', update, {passive: true});
+  controls.hidden = false;
+  update();
+});

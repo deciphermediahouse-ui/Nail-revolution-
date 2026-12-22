@@ -4,218 +4,218 @@
   "routes": [
     {
       "page": "nail-care.html",
-      "bytes": 6243,
-      "gzipBytes": 2560,
+      "bytes": 6195,
+      "gzipBytes": 2538,
       "headings": 1,
       "images": 1
     },
     {
       "page": "course-advanced.html",
-      "bytes": 10126,
-      "gzipBytes": 3757,
+      "bytes": 10078,
+      "gzipBytes": 3738,
       "headings": 1,
       "images": 0
     },
     {
       "page": "syllabus-advanced.html",
-      "bytes": 9200,
-      "gzipBytes": 3504,
+      "bytes": 9152,
+      "gzipBytes": 3484,
       "headings": 1,
       "images": 0
     },
     {
       "page": "index.html",
-      "bytes": 28237,
-      "gzipBytes": 7406,
+      "bytes": 28535,
+      "gzipBytes": 7537,
       "headings": 1,
-      "images": 9
+      "images": 11
     },
     {
       "page": "custom-nail-art.html",
-      "bytes": 6271,
-      "gzipBytes": 2572,
+      "bytes": 6223,
+      "gzipBytes": 2551,
       "headings": 1,
       "images": 1
     },
     {
       "page": "lashes.html",
-      "bytes": 6207,
-      "gzipBytes": 2496,
+      "bytes": 6159,
+      "gzipBytes": 2475,
       "headings": 1,
       "images": 0
     },
     {
       "page": "testimonials.html",
-      "bytes": 6417,
-      "gzipBytes": 2657,
+      "bytes": 7100,
+      "gzipBytes": 2844,
       "headings": 1,
-      "images": 0
+      "images": 2
     },
     {
       "page": "contact.html",
-      "bytes": 7306,
-      "gzipBytes": 2871,
+      "bytes": 7255,
+      "gzipBytes": 2843,
       "headings": 1,
       "images": 0
     },
     {
       "page": "booking.html",
-      "bytes": 7706,
-      "gzipBytes": 3096,
+      "bytes": 7658,
+      "gzipBytes": 3073,
       "headings": 1,
       "images": 1
     },
     {
       "page": "course-pro.html",
-      "bytes": 11914,
-      "gzipBytes": 4201,
+      "bytes": 11866,
+      "gzipBytes": 4176,
       "headings": 1,
       "images": 0
     },
     {
       "page": "academy-trial.html",
-      "bytes": 6105,
-      "gzipBytes": 2599,
+      "bytes": 6057,
+      "gzipBytes": 2575,
       "headings": 1,
       "images": 0
     },
     {
       "page": "nailacademy-2.html",
-      "bytes": 5358,
-      "gzipBytes": 2284,
+      "bytes": 5310,
+      "gzipBytes": 2263,
       "headings": 1,
       "images": 0
     },
     {
       "page": "academy-guide.html",
-      "bytes": 15631,
-      "gzipBytes": 4724,
+      "bytes": 15583,
+      "gzipBytes": 4703,
       "headings": 1,
       "images": 0
     },
     {
       "page": "gel-polish.html",
-      "bytes": 6250,
-      "gzipBytes": 2556,
+      "bytes": 6202,
+      "gzipBytes": 2534,
       "headings": 1,
       "images": 1
     },
     {
       "page": "menu.html",
-      "bytes": 8132,
-      "gzipBytes": 3069,
+      "bytes": 8081,
+      "gzipBytes": 3041,
       "headings": 1,
       "images": 0
     },
     {
       "page": "syllabus-pro.html",
-      "bytes": 10995,
-      "gzipBytes": 3937,
+      "bytes": 10947,
+      "gzipBytes": 3914,
       "headings": 1,
       "images": 0
     },
     {
       "page": "nailacademypro.html",
-      "bytes": 5345,
-      "gzipBytes": 2285,
-      "headings": 1,
-      "images": 0
-    },
-    {
-      "page": "syllabus-basic.html",
-      "bytes": 8427,
-      "gzipBytes": 3300,
-      "headings": 1,
-      "images": 0
-    },
-    {
-      "page": "work.html",
-      "bytes": 11624,
-      "gzipBytes": 3698,
-      "headings": 1,
-      "images": 6
-    },
-    {
-      "page": "academy-fees.html",
-      "bytes": 6334,
-      "gzipBytes": 2514,
-      "headings": 1,
-      "images": 0
-    },
-    {
-      "page": "academy-enquire.html",
-      "bytes": 6040,
-      "gzipBytes": 2593,
-      "headings": 1,
-      "images": 0
-    },
-    {
-      "page": "course-basic.html",
-      "bytes": 9358,
-      "gzipBytes": 3561,
-      "headings": 1,
-      "images": 0
-    },
-    {
-      "page": "academy-students.html",
-      "bytes": 5930,
-      "gzipBytes": 2506,
-      "headings": 1,
-      "images": 1
-    },
-    {
-      "page": "nailacademy-1.html",
-      "bytes": 5361,
-      "gzipBytes": 2282,
-      "headings": 1,
-      "images": 0
-    },
-    {
-      "page": "nail-extensions.html",
-      "bytes": 6292,
-      "gzipBytes": 2552,
-      "headings": 1,
-      "images": 1
-    },
-    {
-      "page": "content-notes.html",
-      "bytes": 5236,
+      "bytes": 5297,
       "gzipBytes": 2261,
       "headings": 1,
       "images": 0
     },
     {
+      "page": "syllabus-basic.html",
+      "bytes": 8379,
+      "gzipBytes": 3275,
+      "headings": 1,
+      "images": 0
+    },
+    {
+      "page": "work.html",
+      "bytes": 12310,
+      "gzipBytes": 3814,
+      "headings": 1,
+      "images": 8
+    },
+    {
+      "page": "academy-fees.html",
+      "bytes": 6286,
+      "gzipBytes": 2490,
+      "headings": 1,
+      "images": 0
+    },
+    {
+      "page": "academy-enquire.html",
+      "bytes": 5992,
+      "gzipBytes": 2571,
+      "headings": 1,
+      "images": 0
+    },
+    {
+      "page": "course-basic.html",
+      "bytes": 9310,
+      "gzipBytes": 3541,
+      "headings": 1,
+      "images": 0
+    },
+    {
+      "page": "academy-students.html",
+      "bytes": 5882,
+      "gzipBytes": 2483,
+      "headings": 1,
+      "images": 1
+    },
+    {
+      "page": "nailacademy-1.html",
+      "bytes": 5313,
+      "gzipBytes": 2260,
+      "headings": 1,
+      "images": 0
+    },
+    {
+      "page": "nail-extensions.html",
+      "bytes": 6244,
+      "gzipBytes": 2531,
+      "headings": 1,
+      "images": 1
+    },
+    {
+      "page": "content-notes.html",
+      "bytes": 5188,
+      "gzipBytes": 2237,
+      "headings": 1,
+      "images": 0
+    },
+    {
       "page": "academy.html",
-      "bytes": 8221,
-      "gzipBytes": 3227,
+      "bytes": 8173,
+      "gzipBytes": 3207,
       "headings": 1,
       "images": 2
     },
     {
       "page": "academy-certification.html",
-      "bytes": 6176,
-      "gzipBytes": 2571,
+      "bytes": 6128,
+      "gzipBytes": 2547,
       "headings": 1,
       "images": 1
     },
     {
       "page": "services.html",
-      "bytes": 8205,
-      "gzipBytes": 3064,
+      "bytes": 8170,
+      "gzipBytes": 3044,
       "headings": 1,
       "images": 0
     },
     {
       "page": "collections.html",
-      "bytes": 11294,
-      "gzipBytes": 3556,
+      "bytes": 11246,
+      "gzipBytes": 3534,
       "headings": 1,
       "images": 6
     },
     {
       "page": "privacy.html",
-      "bytes": 6235,
-      "gzipBytes": 2647,
+      "bytes": 6187,
+      "gzipBytes": 2626,
       "headings": 1,
       "images": 0
     }
@@ -229,7 +229,7 @@
     "transformation.js": 846,
     "studio.js": 1918,
     "enquiry.js": 842,
-    "customizer.js": 2215,
-    "common.js": 1482
+    "customizer.js": 2075,
+    "common.js": 1894
   }
 }
